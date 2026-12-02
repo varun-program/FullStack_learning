@@ -1,3 +1,4 @@
+@import url('https://fonts.cdnfonts.com/css/one-piece');
 .body{
     margin: 20px;
     background: black;
@@ -27,4 +28,5 @@
 .details{
     font-style: bold;
     color: white;
+    font-family: 'One piece',sans-serif;
 }
