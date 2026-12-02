@@ -1,11 +1,30 @@
 .body{
-    margin: 30px;
+    margin: 20px;
+    background: black;
 }
 .profile-pic{
     width: 150px;
+    border: 1px solid black;
 }
 .card{
-    border:1px dotted blue;
+    margin-top: 50px;
     padding: 20px;
+    width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    background: #a61f26;
     display: flex;
+    justify-content: space-around;
+    border-bottom: 20px solid #e8c74e;
+
+}
+.dotted-bule{
+    border: 1px dotted blue;
+}
+.centering{
+    text-align: center;
+}
+.details{
+    font-style: bold;
+    color: white;
 }
