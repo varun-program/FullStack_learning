@@ -1,0 +1,1 @@
+installed pip Flask,Flask-SQLAlchemy//-database,Flask-cors//routing,
