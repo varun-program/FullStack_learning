@@ -1,10 +1,15 @@
+@import url('https://fonts.googleapis.com/css2?family=Matemasie&family=Oi&family=Orbitron:wght@400..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
 body{
+    margin-top: 30px;
     background-image: url("./images/guillermo-ferla-Oze6U2m1oYU-unsplash.jpg");
     color: white;
     background-size: cover;
     text-align: center;
+    font-family:  "Orbitron", sans-serif;
 }
 .btn{
     padding: 6px 12px;
+    border: none;
+    background: white;
     
 }
