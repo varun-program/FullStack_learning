@@ -13,3 +13,13 @@ body{
     background: white;
     
 }
+/* if use id instead of class in css i need to represent it has #id name */
+.span{
+    border-bottom:10px solid rgb(255, 255, 255);
+}
+#main-logo{
+    width: 100px;
+    border-bottom: 1px solid white;
+      border-left: 1px solid rgb(136, 75, 75);
+        border-right: 1px solid rgb(136, 75, 75);
+}
