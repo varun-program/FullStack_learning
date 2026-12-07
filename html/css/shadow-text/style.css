@@ -1,0 +1,13 @@
+@import url('https://googleapis.com');
+body{
+    letter-spacing: 4px;
+    background: #ff0000;
+    color:#fafbf4;
+    text-align: center;
+    font-family: 'Bebas Neue', sans-serif;
+
+}
+h1{
+    font-size: 80px;
+    text-shadow: -5px -5px  5px rgb(0, 0, 0);
+}
