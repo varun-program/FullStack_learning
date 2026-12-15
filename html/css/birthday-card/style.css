@@ -78,3 +78,16 @@ h3,h4,h2{
     background-size: cover;
     background-position: center;
 }
+#cover-wide{
+    height: 200px;
+}
+#cover-wide:hover{
+    background: url(images/king.gif);
+    background-position: center;
+    background-size: cover;
+}
+#footer{
+    font-family: 'Times New Roman', Times, serif;
+    width: 300px;
+    margin: 20px auto;
+}
