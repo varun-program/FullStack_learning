@@ -3,7 +3,7 @@ body{
     text-align: center;
     font-family: 'One piece',sans-serif;
     font-weight: 400px;
-    background: #90201D;
+    background: linear-gradient(#90201D,rgb(0, 0, 0));
     color: aliceblue;
    
 }
@@ -15,7 +15,7 @@ body{
  border-radius: 50%;
  border: 8px yellow solid;
 }
-h3,h4,h2{
+h3,h4,h2,p{
     text-shadow: 0 0 2px black;
   
 }
