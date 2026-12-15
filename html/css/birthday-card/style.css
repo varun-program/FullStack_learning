@@ -3,7 +3,7 @@ body{
     text-align: center;
     font-family: 'One piece',sans-serif;
     font-weight: 400px;
-    background: red;
+    background: #90201D;
     color: aliceblue;
    
 }
@@ -58,5 +58,13 @@ h3,h4,h2{
 .cover:hover{
     background: url(images/One-Piece\ -Luffy.gif);
     background-position: center;
+    background-size: cover;
     background-repeat: no-repeat;
+}
+#cover-gif-gear5:hover{
+    background: url(images/gear5.gif);
+    /* background-repeat: no-repeat; */
+    background-size: cover;
+    background-position: center;
+
 }
