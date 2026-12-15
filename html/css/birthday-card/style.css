@@ -55,3 +55,8 @@ h3,h4,h2{
     border: 6px solid white;
     border-radius: 5px;
 }
+.cover:hover{
+    background: url(images/One-Piece\ -Luffy.gif);
+    background-position: center;
+    background-repeat: no-repeat;
+}
